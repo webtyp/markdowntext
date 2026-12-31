@@ -2,7 +2,7 @@ module webtyp.com/markdowntext
 
 go 1.27.4
 
-require webtyp.com/dom v0.13.50
+require webtyp.com/dom v0.13.51
 
 require (
 	webtyp.com/calendar v0.1.1 // indirect
