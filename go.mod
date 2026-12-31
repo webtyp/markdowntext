@@ -10,6 +10,6 @@ require (
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fmt v1.0.6 // indirect
 	webtyp.com/js v0.1.15 // indirect
-	webtyp.com/lang v0.1.30 // indirect
-	webtyp.com/time v0.7.1 // indirect
+	webtyp.com/lang v0.1.31 // indirect
+	webtyp.com/time v0.7.2 // indirect
 )
